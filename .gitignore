@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+*.zip
+# third-party (CC BY-NC) index file; the notebook downloads it from Kaggle
+docs/musv_datasets_info.xlsx
