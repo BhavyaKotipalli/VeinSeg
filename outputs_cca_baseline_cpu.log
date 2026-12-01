@@ -1,0 +1,58 @@
+device: cpu
+[cca] 1100 pairs, 38 recordings, 0 images without mask
+label values (sample): {0: 200, 255: 200}
+       images  groups
+split                
+test      202      11
+train     729      21
+val       169       6
+train foreground fraction 0.0238; empty train masks 0
+params: 1942289
+ep   1 | train 0.6682 | val 0.5857 | val Dice 0.8578 | lr 1.0e-03 | 119.0s  * saved
+ep   2 | train 0.5057 | val 0.4219 | val Dice 0.9122 | lr 1.0e-03 |  88.9s  * saved
+ep   3 | train 0.3540 | val 0.2690 | val Dice 0.8653 | lr 1.0e-03 |  85.7s
+ep   4 | train 0.1922 | val 0.1745 | val Dice 0.8899 | lr 1.0e-03 |  85.9s
+ep   5 | train 0.1086 | val 0.0759 | val Dice 0.9376 | lr 1.0e-03 |  76.6s  * saved
+ep   6 | train 0.0654 | val 0.0649 | val Dice 0.9239 | lr 1.0e-03 |  77.7s
+ep   7 | train 0.0558 | val 0.0770 | val Dice 0.8984 | lr 1.0e-03 |  80.8s
+ep   8 | train 0.0440 | val 0.0433 | val Dice 0.9431 | lr 1.0e-03 |  75.7s  * saved
+ep   9 | train 0.0395 | val 0.0567 | val Dice 0.9168 | lr 1.0e-03 |  73.2s
+ep  10 | train 0.0373 | val 0.0579 | val Dice 0.9106 | lr 1.0e-03 |  76.3s
+ep  11 | train 0.0401 | val 0.0872 | val Dice 0.8640 | lr 1.0e-03 |  73.1s
+ep  12 | train 0.0395 | val 0.1293 | val Dice 0.7913 | lr 5.0e-04 |  79.4s
+ep  13 | train 0.0364 | val 0.0392 | val Dice 0.9410 | lr 5.0e-04 |  82.4s
+ep  14 | train 0.0332 | val 0.0432 | val Dice 0.9327 | lr 5.0e-04 |  97.5s
+ep  15 | train 0.0327 | val 0.0317 | val Dice 0.9527 | lr 5.0e-04 | 102.6s  * saved
+ep  16 | train 0.0321 | val 0.0359 | val Dice 0.9446 | lr 5.0e-04 |  84.4s
+ep  17 | train 0.0321 | val 0.0343 | val Dice 0.9471 | lr 5.0e-04 |  84.2s
+ep  18 | train 0.0310 | val 0.0336 | val Dice 0.9476 | lr 5.0e-04 |  92.6s
+ep  19 | train 0.0308 | val 0.0412 | val Dice 0.9345 | lr 2.5e-04 |  88.1s
+ep  20 | train 0.0307 | val 0.0321 | val Dice 0.9503 | lr 2.5e-04 |  89.2s
+ep  21 | train 0.0297 | val 0.0323 | val Dice 0.9495 | lr 2.5e-04 |  81.0s
+ep  22 | train 0.0297 | val 0.0359 | val Dice 0.9429 | lr 2.5e-04 |  84.1s
+ep  23 | train 0.0293 | val 0.0353 | val Dice 0.9437 | lr 1.3e-04 |  73.1s
+early stop: no val Dice improvement for 8 epochs
+best val Dice 0.9527 at epoch 15 -> outputs/cca_baseline_cpu\best_model.pt
+D:\Resume\ITS Resumes\VeinSeg\veinseg\viz.py:55: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+val threshold sweep: {0.2: 0.9478, 0.25: 0.9482, 0.3: 0.9483, 0.35: 0.9484, 0.4: 0.9484, 0.45: 0.9483, 0.5: 0.9481, 0.55: 0.9479, 0.6: 0.9476, 0.65: 0.9472, 0.7: 0.9467, 0.75: 0.946, 0.8: 0.9451} -> chosen 0.4
+
+=== VAL (169 images, 6 groups, 0 empty GT) @ thr 0.4
+                  dice     iou  precision  recall      f1
+macro_mean      0.9484  0.9027     0.9460  0.9537  0.9484
+macro_std       0.0232  0.0404     0.0423  0.0426  0.0232
+macro_median    0.9547  0.9134     0.9534  0.9646  0.9547
+micro_pooled    0.9485  0.9021     0.9444  0.9526  0.9485
+per_group_mean  0.9470  0.9002     0.9429  0.9541  0.9470
+
+=== TEST (202 images, 11 groups, 0 empty GT) @ thr 0.4
+                  dice     iou  precision  recall      f1
+macro_mean      0.9426  0.8924     0.9598  0.9293  0.9426
+macro_std       0.0252  0.0425     0.0453  0.0445  0.0252
+macro_median    0.9482  0.9015     0.9720  0.9365  0.9482
+micro_pooled    0.9429  0.8920     0.9600  0.9264  0.9429
+per_group_mean  0.9337  0.8771     0.9482  0.9258  0.9337
+D:\Resume\ITS Resumes\VeinSeg\veinseg\viz.py:78: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+saved to outputs/cca_baseline_cpu
